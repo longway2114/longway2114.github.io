@@ -2,33 +2,35 @@
 <html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>longway</title>
 <style>
-*{box-sizing:border-box}body{margin:auto;width:min(1080px,91%);background:#faf9f4;color:#213c35;font:16px/1.85 system-ui,"Microsoft YaHei",sans-serif}a{color:inherit;text-decoration:none}header,nav,footer,.line,.logo,.row{display:flex;align-items:center;justify-content:space-between;gap:22px}header{height:92px}nav{font-size:15px;gap:32px}nav a{padding:5px 0;border-bottom:2px solid transparent}nav a.active,a:hover{color:#b35430;border-color:currentColor}.logo{font:bold 29px Georgia;letter-spacing:-1px;gap:10px}main{min-height:70vh}.hero{position:relative;isolation:isolate;background:#eeede2;border-radius:22px;overflow:hidden;padding:58px 5% 68px}.art{position:absolute;width:66%;right:0;bottom:0;z-index:-1}.hero p{max-width:46%;margin:10px 0 28px}small,time,.label,footer{font:13px/1.6 monospace;color:#687b71}.label{letter-spacing:2px;color:#a74e29;font-weight:bold}h1,h2,h3{font-family:Georgia,"Songti SC",SimSun,serif;line-height:1.45;margin:12px 0}h1{font-size:clamp(30px,3.7vw,45px)}h2{font-size:27px}h3{font-size:22px}p{color:#50645b}.btn{display:inline-block;background:#235344;color:white;border-radius:30px;padding:9px 21px;font-size:14px}.btn:hover{background:#346e5c;color:white}.grid{display:grid;grid-template-columns:2.2fr 1fr;gap:6%;margin-top:36px}.line{border-bottom:1px solid #d8ddd5;padding-bottom:9px}.line a{font-size:14px}.row{padding:22px 0;border-bottom:1px solid #d8ddd5}.row p{margin:0;font-size:15px}.row h3{margin:7px 0}.arrow{font-size:22px}.row:hover .arrow{transform:translate(3px,-3px)}b{font-size:12px;background:#e5ece2;padding:4px 10px;color:#38614c;border-radius:6px;margin-left:12px}aside{background:#e9eee5;border-radius:18px;padding:27px;align-self:start;margin-top:10px}aside .row{border:0;padding:12px 0}aside b{display:none}footer{border-top:1px solid #d8ddd5;margin:62px 0 0;padding:25px 0 40px;flex-wrap:wrap}article,section{max-width:800px;margin:48px auto}article{max-width:710px;overflow-wrap:anywhere}article p,article li{font-size:17px;line-height:2.1}article h2{margin-top:35px}article a{text-decoration:underline}article img{max-width:100%}pre{overflow:auto;padding:18px;background:#e8eee6}code{background:#e8eee6;padding:3px}input{font:inherit;width:100%;padding:10px 18px;background:transparent;border:1px solid #adbfb1;border-radius:12px;margin:15px 0}.trail{border-left:2px solid #c3d4c6;padding-left:24px}.trail .row{position:relative}.trail .row:before{content:"";position:absolute;left:-31px;top:31px;background:#bf6136;border-radius:50%;width:12px;height:12px}
-@media(max-width:760px){header{height:auto;flex-direction:column;padding:22px 0;gap:12px}nav{gap:19px;font-size:14px}.grid{display:block}aside{margin-top:28px}.hero{padding:30px 7% 38vw}.hero p{max-width:100%;margin-bottom:14px}.art{width:96%}.row{gap:8px}h3{font-size:20px}section,article{margin:20px auto}}
+*{box-sizing:border-box}body{margin:auto;width:min(1080px,91%);background:#ffffff;color:#112342;font:16px/1.85 system-ui,"Microsoft YaHei",sans-serif}a{color:inherit;text-decoration:none}header,nav,footer,.line,.logo,.row{display:flex;align-items:center;justify-content:space-between;gap:22px}header{height:92px}nav{font-size:15px;gap:32px}nav a{padding:5px 0;border-bottom:2px solid transparent}nav a.active,a:hover{color:#1257db;border-color:currentColor}.logo{font:bold 29px Georgia;letter-spacing:-1px;gap:10px}main{min-height:70vh}small,time,.label,footer{font:13px/1.6 monospace;color:#627493}.label{letter-spacing:2px;color:#1257db;font-weight:bold}h1,h2,h3{font-family:Georgia,"Songti SC",SimSun,serif;line-height:1.45;margin:12px 0}h1{font-size:clamp(30px,3.7vw,45px)}h2{font-size:27px}h3{font-size:22px}p{color:#495d79}.grid{display:grid;grid-template-columns:2.2fr 1fr;gap:6%;margin-top:36px}.line{border-bottom:1px solid #dfe7f3;padding-bottom:9px}.line a{font-size:14px}.row{padding:22px 0;border-bottom:1px solid #dfe7f3}.row p{margin:0;font-size:15px}.row h3{margin:7px 0}.arrow{font-size:22px}.row:hover .arrow{transform:translate(3px,-3px)}b{font-size:12px;background:#eef5ff;padding:4px 10px;color:#165aca;border-radius:6px;margin-left:12px}footer{border-top:1px solid #dfe7f3;margin:62px 0 0;padding:25px 0 40px;flex-wrap:wrap}article,section{max-width:800px;margin:48px auto}article{max-width:710px;overflow-wrap:anywhere}article p,article li{font-size:17px;line-height:2.1}article h2{margin-top:35px}article a{text-decoration:underline}article img{max-width:100%}pre{overflow:auto;padding:18px;background:#f3f7fd}code{background:#f3f7fd;padding:3px}input{font:inherit;width:100%;padding:10px 18px;background:transparent;border:1px solid #cdd8ea;border-radius:12px;margin:15px 0}.trail{border-left:2px solid #dfe7f3;padding-left:24px}.trail .row{position:relative}.trail .row:before{content:"";position:absolute;left:-31px;top:31px;background:#1257db;border-radius:50%;width:12px;height:12px}
+
+header{height:80px;border-bottom:1px solid #dfe7f3}nav{height:100%}nav a{display:grid;align-items:center;height:100%}.logo{font:bold 24px Arial;letter-spacing:-1px;gap:11px}.logo:before{content:"";width:25px;height:24px;background:#1257db;clip-path:polygon(30% 0,57% 0,34% 72%,100% 72%,91% 100%,0 100%)}
+.profile{position:relative;padding:48px 0 36px;isolation:isolate}.intro{width:59%}.mesh{position:absolute;width:39%;right:0;top:32px;z-index:-1}h1,h2,h3{font-family:inherit;letter-spacing:-.025em}.profile h1{font:600 clamp(52px,6vw,76px)/1.12 Arial;letter-spacing:-.055em;margin:12px 0 20px}.profile h1:after{content:".";color:#1257db}.links{display:flex;font:600 15px Arial;gap:26px;margin-top:22px}.links a,.line a,.arrow,article a{color:#1257db}.intro p{margin:6px 0;white-space:pre-line}.facts{display:grid;grid-template-columns:repeat(4,1fr);padding:22px 0;background:#f4f8ff;margin:0}.facts div{padding:0 24px;border-left:1px solid #dfe7f3;overflow-wrap:anywhere}.facts div:first-child{border:0}dt{font-weight:600;font-size:15px}dd{margin:5px 0 0;font-size:14px;color:#506786}.empty{color:#687b96}.grid{grid-template-columns:1.25fr 1fr;margin:44px 0}.line h2{margin:0;font-size:22px}.line h2:before{content:"";display:inline-block;width:4px;height:19px;margin-right:12px;background:#1257db;vertical-align:-1px}.row h3{font-size:19px}.row p{font-size:14px}
+@media(max-width:760px){header{height:auto;flex-direction:column;gap:12px;padding-top:18px}nav{gap:22px;font-size:14px}nav a{padding-bottom:10px}.intro{width:auto}.mesh{width:33%;top:22px}.profile{padding:32px 0}.profile h1{font-size:clamp(36px,10vw,54px)}.facts{grid-template-columns:1fr 1fr;gap:18px 0}.facts div{padding:0 14px}.facts div:nth-child(odd){border:0}.grid{display:block;margin-top:32px}aside{margin-top:34px}.row{gap:8px}article,section{margin:32px auto}}
 </style>
-<header><a class="logo" href="#home"><svg width="38" height="38" viewBox="0 0 40 40"><circle cx="20" cy="20" r="20" fill="#234f41"/><circle cx="26" cy="12" r="4" fill="#f5ac68"/><path d="M5 27L16 12 26 27 30 21 35 27" fill="none" stroke="ivory" stroke-width="2"/></svg><span></span></a><nav></nav></header>
+<header><a class="logo" href="#home"><span></span></a><nav></nav></header>
 <main></main><footer><span></span><a href="#">回到首页 ↑</a></footer>
-<template>
-<svg class="art" viewBox="0 0 700 358" aria-hidden="true">
-<defs><linearGradient id="fade"><stop stop-color="#eeede2"/><stop offset=".54" stop-color="#eeede2" stop-opacity="0"/></linearGradient>
-<filter id="grain"><feTurbulence baseFrequency=".54" numOctaves="3"/></filter>
-<path id="pine" d="M0 0l-6 20 3-1-8 17 5-2-10 20 14-3v11h4V51l14 3-10-20 5 2-8-17 3 1Z"/></defs>
-<circle cx="493" cy="116" r="56" fill="#e89360"/>
-<path fill="#c8d1bd" d="M0 212L118 190 183 202 290 151 325 163 390 126 447 158 490 144 522 157 640 93 700 127V358H0Z"/>
-<path fill="#94afa0" d="M0 255L171 210 237 228 351 179 425 210 539 165 581 175 700 117V358H0Z"/>
-<path fill="#648e80" d="M0 250Q173 154 361 241T700 200V358H0Z"/>
-<path fill="#f4e4bf" d="M0 272H700V358H0Z"/>
-<path fill="#386758" d="M700 180Q590 206 524 246L352 287H700ZM0 223Q200 212 304 270L449 308H0Z"/>
-<path fill="#20493f" d="M700 265Q526 316 393 319T120 358H700Z"/>
-<g id="trees"></g><path d="M361 89q9-3 15 5 4-11 14-12m-64 26q7-3 12 4 3-8 11-9m48-39q6-2 10 3 3-7 9-8" fill="none" stroke="#405a50" stroke-width="2"/>
-<path fill="url(#fade)" d="M0 0H700V358H0Z"/><rect width="100%" height="100%" filter="url(#grain)" opacity=".08"/></svg>
-</template>
+
 <script>
 const {site,items}=/*DATA*/
-const $=s=>document.querySelector(s),nav={home:'首页',notes:'笔记',projects:'项目',timeline:'时间线',about:'关于'}
+const $=s=>document.querySelector(s),nav={home:'首页',notes:'笔记',projects:'项目',timeline:'时间线'}
 const esc=s=>String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
 $('.logo span').textContent=site.name
 $('footer span').textContent='© '+new Date().getFullYear()+' '+site.name+'  /  学习手记'
 function row(i){return `<a class="row" href="#${i.id}"><div><time>${esc(i.date)}</time><b>${esc(i.tag||nav[i.dir])}</b><h3>${esc(i.title)}</h3><p>${esc(i.summary)}</p></div><span class="arrow">↗</span></a>`}
+
+const facts=[['education','教育背景'],['interests','研究兴趣'],['skills','专业技能'],['current','近期学习']].map(([k,t])=>'<div><dt>'+t+'</dt><dd>'+(esc(site[k])||'<span class="empty">待补充</span>')+'</dd></div>').join('')
+const curves=[]
+for(let axis=0;axis<2;axis++)for(let i=-18;i<=18;i++){
+ let d=''
+ for(let j=-54;j<=54;j++){
+ const u=axis?i/18:j/54,v=axis?j/54:i/18
+ const x=208+107*u+91*v,y=158+48*v-34*u-88*Math.exp(-3*(u*u+v*v))*Math.sin(3*u+2*v+.6)+18*Math.sin(3*v-2*u)
+ d+=(j===-54?'M':'L')+x.toFixed(1)+' '+y.toFixed(1)
+ }
+ curves.push('<path d="'+d+'"/>')
+}
+const mesh='<svg class="mesh" aria-hidden="true" viewBox="0 0 416 300" fill="none" stroke="#2165e5" stroke-width=".8" opacity=".82">'+curves.join('')+'</svg>'
 function render(){
 const id=location.hash.slice(1)||'home',key=id.split('/')[0],item=items.find(i=>i.id===id)
 $('nav').innerHTML=Object.entries(nav).map(([k,v])=>`<a class="${k===key?'active':''}" href="#${k}">${v}</a>`).join('')
@@ -36,15 +38,10 @@ document.title=(item?.title||nav[key]||'页面不存在')+' · '+site.name
 const list=items.filter(i=>i.dir===key||key==='timeline')
 let content=''
 if(item)content=`<article><a href="#${key}">← 返回${nav[key]}</a><h1>${esc(item.title)}</h1><time>${item.date}</time><b>${esc(item.tag)}</b>${item.html}</article>`
-else if(id==='home')content=`<div class="hero">${$('template').innerHTML}<div class="label">FIELD NOTES　/　学习手记</div><h1>${esc(site.title)}</h1><p>${esc(site.bio)}</p><a class="btn" href="#notes">浏览笔记　→</a></div><div class="grid"><div><div class="line"><h2>最近更新</h2><a href="#notes">全部笔记 →</a></div>${items.filter(i=>i.dir==='notes').slice(0,4).map(row).join('')||'等待第一篇笔记'}</div><aside><div class="label">PROJECTS　/　项目</div>${items.filter(i=>i.dir==='projects').slice(0,1).map(row).join('')}<a href="#projects">查看全部项目 →</a></aside></div>`
-else if(id==='about')content=`<article><div class="label">ABOUT ME</div><h1>你好，我是 ${esc(site.name)}。</h1><p>${esc(site.about)}</p><a href="#timeline">看看我的成长时间线 →</a></article>`
+else if(id==='home'||id==='about')content=`<div class="profile"><div class="intro"><div class="label">${esc(site.title)}　/　PROFILE</div><h1>${esc(site.name)}</h1><p>${esc(site.bio)}</p><p>${esc(site.about)}</p><div class="links"><a href="https://github.com/longway2114">GitHub ↗</a><a href="#projects">项目经历 →</a></div></div>${mesh}</div><dl class="facts">${facts}</dl><div class="grid"><div><div class="line"><h2>学习笔记</h2><a href="#notes">全部笔记 →</a></div>${items.filter(i=>i.dir==='notes').slice(0,4).map(row).join('')||'等待第一篇笔记'}</div><aside><div class="line"><h2>项目经历</h2><a href="#projects">全部项目 →</a></div>${items.filter(i=>i.dir==='projects').slice(0,3).map(row).join('')}</aside></div>`
 else if(id===key&&Object.hasOwn(nav,key))content=`<section><div class="label">${key.toUpperCase()} / ${list.length}</div><h1>${nav[key]}</h1><input type="search" aria-label="搜索" placeholder="搜索标题、标签或正文…"><div id="results" class="${key==='timeline'?'trail':''}"></div></section>`
 else content='<section>页面不存在，<a href="#home">返回首页</a></section>'
 $('main').innerHTML=content
-if($('#trees'))$('#trees').innerHTML=Array.from({length:68},(_,i)=>{
-const x=410+i*4.4,s=(x-380)/310*(.35+Math.sin(i*13)**2*1.6),y=330-(x-410)*.16
-return `<use href="#pine" fill="#20493f" transform="translate(${x} ${y-57*s}) scale(${s})"/>`
-}).join('')
 if($('input')){const search=()=>{$('#results').innerHTML=list.filter(i=>[i.title,i.tag,i.summary,i.html.replace(/<[^>]+>/g,'')].join(' ').toLowerCase().includes($('input').value.trim().toLowerCase())).map(row).join('')||'<p>没有找到相关内容。</p>'};$('input').oninput=search;search()}
 scrollTo(0,0)
 }
